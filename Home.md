@@ -13,8 +13,3 @@ This approach provides a foundation for advanced forms of semantic computation, 
 - [Theoretical Structure](https://github.com/LILY-QML/HDC/wiki/Theoretical-Structure)
 - [Code Documentation](https://github.com/LILY-QML/HDC/wiki/Code-Documentation)
 - [User Interface (UI) Usage](https://github.com/LILY-QML/HDC/wiki/User-Interface)
-
----
-
-**This work is part of the [LILY Project](https://www.lilyqml.de)**  
-For more information, visit: [www.lilyqml.de](https://www.lilyqml.de)
